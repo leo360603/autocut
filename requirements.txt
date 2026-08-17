@@ -1,0 +1,11 @@
+# 語音辨識（會自動一併安裝 torch，體積較大，第一次安裝需要一點時間）
+openai-whisper
+
+# 自動去除影片無聲片段
+auto-editor
+
+# 產生/處理 .ass、.srt 字幕
+pysubs2
+
+# 離線中翻英（需另外執行 download_model.py 下載語言模型一次）
+argostranslate

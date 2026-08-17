@@ -1,0 +1,10 @@
+{
+    "font_size": "62",
+    "en_font_size": "34",
+    "margin_v": "600",
+    "audio_gate": "8%",
+    "margin_time": "0.15s",
+    "font_name": "微軟正黑體",
+    "enable_english": true,
+    "remove_spaces": true
+}
