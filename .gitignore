@@ -1,0 +1,28 @@
+# ---- 敏感資訊 ----
+.env
+
+# ---- Python 虛擬環境 / 快取 ----
+venv/
+__pycache__/
+*.pyc
+
+# ---- 使用者素材（保留資料夾結構，不上傳實際檔案） ----
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# ---- 每次執行的暫存檔 ----
+edited.mp4
+edited.srt
+edited.txt
+edited.json
+keyword.ass
+keyword.srt
+keyword.srt.bak
+temp_config.json
+字幕校對.txt
+
+# ---- 系統雜項 ----
+.DS_Store
+Thumbs.db
